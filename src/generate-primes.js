@@ -16,4 +16,6 @@ const generatePrimes = (N) => {
 
     return primes;
 }
-console.log(generatePrimes(20));
+// console.log(generatePrimes(100));
+
+export default { generatePrimes }
