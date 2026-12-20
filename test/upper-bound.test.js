@@ -1,7 +1,6 @@
-// test/upper-bound.test.js
-import test from 'node:test';
-import assert from 'node:assert';
-import { upperBoundForNthPrime } from '../src/upper-bound.js';
+import test from "node:test";
+import assert from "node:assert";
+import { upperBoundForNthPrime } from "../src/upper-bound.js";
 
 // Known nth primes, so each bound can be checked against the real value
 const knownPrimes = [

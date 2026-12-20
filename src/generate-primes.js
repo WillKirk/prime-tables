@@ -1,9 +1,9 @@
-// generates an array of prime numbers up till a limit
-const generatePrimes = (limit) => {
+// generates an array of prime numbers up till a given limit
+export const generatePrimes = (limit) => {
     let primes = [];
     for (let i = 2; i <= limit; i++){
         let isPrime = true
-        for (let j = 2; j*j <= i; j++){
+        for (let j = 2; j * j <= i; j++){
             if( i % j === 0){
                 isPrime = false;
                 break
@@ -16,5 +16,3 @@ const generatePrimes = (limit) => {
 
     return primes;
 }
-
-export { generatePrimes };

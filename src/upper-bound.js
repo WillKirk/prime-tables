@@ -1,4 +1,5 @@
-const upperBoundForNthPrime = (N) => {
+//calculates the upper bound for the nth prime number
+export const upperBoundForNthPrime = (N) => {
     // the below formula needs n >= 6, so return 13 (the 6th prime) to cover the first 5; extras are dropped later
     if (N < 6) {
         return 13;
@@ -10,5 +11,3 @@ const upperBoundForNthPrime = (N) => {
 
     return Math.ceil(upperBound);
 };
-
-export { upperBoundForNthPrime };
