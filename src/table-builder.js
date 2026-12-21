@@ -11,5 +11,3 @@ export const tableBuilder = (primes) => {
 
     return table;
 }
-
-console.log(formatTable(firstPrimes(1000), tableBuilder(firstPrimes(1000))));
