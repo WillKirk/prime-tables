@@ -77,5 +77,3 @@ test/
 **Tighter bounds.** Dusart (2010) gives tighter upper bounds for the Nth prime that hold for large N, which would make the sieve's array smaller. The gain is small, so I chose the simpler bound.
 
 **Install as a command.** Add a `bin` entry to `package.json` so the program can be run as `prime-tables 10` from anywhere.
-
-**Linting and formatting.** Add Prettier and ESLint to keep the code style consistent automatically.
