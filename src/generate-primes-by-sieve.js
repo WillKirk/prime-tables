@@ -26,5 +26,3 @@ export const generatePrimesBySieve = (limit) => {
     }
     return primes;
 }
-
-console.log(generatePrimesBySieve(10));

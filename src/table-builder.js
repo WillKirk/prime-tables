@@ -1,4 +1,5 @@
 import { firstPrimes } from "./first-primes.js";
+import { formatTable } from "./format-table.js";
 
 // builds multiplication table for a given array of primes
 export const tableBuilder = (primes) => {
@@ -11,4 +12,4 @@ export const tableBuilder = (primes) => {
     return table;
 }
 
-console.log(tableBuilder(firstPrimes(5)));
+console.log(formatTable(firstPrimes(4), tableBuilder(firstPrimes(4))));

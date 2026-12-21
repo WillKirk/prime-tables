@@ -1,4 +1,3 @@
-import { generatePrimesByDivision } from "./generate-primes-by-division.js"
 import { upperBoundForNthPrime } from "./upper-bound.js"
 import { generatePrimesBySieve } from "./generate-primes-by-sieve.js";
 
