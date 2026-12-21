@@ -27,7 +27,7 @@ export const formatTable = (primes, products) => {
 
     // Header line, a blank space above the row labels
     const blankLabel = ' '.repeat(cellWidth);
-    const header = blankLabel + ' ' + formatCells(primes);
+    const header = blankLabel + '  ' + formatCells(primes);
 
     // Separator line
     const lineLength = primes.length * (cellWidth + 1);

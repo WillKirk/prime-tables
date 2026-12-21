@@ -1,6 +1,3 @@
-import { firstPrimes } from "./first-primes.js";
-import { formatTable } from "./format-table.js";
-
 // builds multiplication table for a given array of primes
 export const tableBuilder = (primes) => {
     const table = primes.map((rowPrime) => {
