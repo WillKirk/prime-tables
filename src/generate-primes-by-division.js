@@ -1,5 +1,5 @@
 // generates an array of prime numbers up till a given limit
-export const generatePrimes = (limit) => {
+export const generatePrimesByDivision = (limit) => {
     let primes = [];
     for (let i = 2; i <= limit; i++){
         let isPrime = true
